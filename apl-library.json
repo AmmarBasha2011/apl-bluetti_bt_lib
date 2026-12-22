@@ -1,0 +1,20 @@
+{
+  "name": "bluetti_bt_lib",
+  "package": "bluetti-bt-lib",
+  "version": "1.0.0",
+  "title": "مكتبة bluetti_bt_lib للغة APL",
+  "description": "مكتبة bluetti_bt_lib للغة APL. كلمات عربية للغة APL تلف حزمة bluetti_bt_lib.",
+  "entry": "bluetti_bt_lib_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "bluetti-bt-lib"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "bluetti_bt_lib"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-bluetti_bt_lib"
+}
