@@ -1,3 +1,5 @@
+Last updated: 2026-12-22
+
 # مكتبة bluetti_bt_lib للغة APL
 
 مكتبة bluetti_bt_lib للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `bluetti_bt_lib`.
